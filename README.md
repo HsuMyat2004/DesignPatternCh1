@@ -1,4 +1,6 @@
-This is the testing project files for design pattern after reading the book called "Head First Design Patterns".
-Abstraction so called "Duck" class (blue print class)
-Interface of behaviors and encapsulated 
-method invoking will be seen here
+This is the testing project files for design pattern.
+
+Follow these "Design Principles"
+-Encapsulation what varies,
+-Program to an interface or Program to a super type (Not an implementation)
+-Favor composition over inheritance
